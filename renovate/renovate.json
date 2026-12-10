@@ -20,16 +20,12 @@
       "matchUpdateTypes": ["major"],
       "automerge": false,
       "labels": ["dependencies", "major"]
-    },
-    {
-      "description": "Security fixes ignore the schedule.",
-      "matchDatasources": ["*"],
-      "vulnerabilityAlerts": {
-        "schedule": ["at any time"],
-        "labels": ["security"]
-      }
     }
   ],
+  "vulnerabilityAlerts": {
+    "schedule": ["at any time"],
+    "labels": ["security"]
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["before 6am on the first day of the month"]
